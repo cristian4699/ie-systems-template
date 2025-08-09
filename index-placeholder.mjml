@@ -1,0 +1,505 @@
+<mjml>
+  <mj-head>
+    <mj-title>Newsletter</mj-title>
+    <mj-font name="Inter" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" />
+
+    <mj-style>
+      .link {
+      color: #1d4a6b !important;
+      text-decoration: underline !important;
+      }
+
+      .no-link {
+      color: #1d4a6b !important;
+      text-decoration: none !important;
+      }
+
+
+      .br-8 img {
+      -webkit-border-top-left-radius: 8px !important;
+      -webkit-border-top-right-radius: 8px !important;
+      -moz-border-radius-topleft: 8px !important;
+      -moz-border-radius-topright: 8px !important;
+      border-top-left-radius: 8px !important;
+      border-top-right-radius: 8px !important;
+      }
+
+
+      @media (max-width: 768px) {
+      .wrapper2 > table > tbody > tr > td {
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+      }
+
+      .dblock {
+      display: block !important;
+      }
+
+      .dinline {
+      display: inline !important;
+      text-align: center !important;
+      }
+
+      .pb-32 {
+      padding-bottom: 32px !important;
+      }
+
+      .section > table > tbody > tr > td {
+      padding-left: 30px !important;
+      padding-right: 30px !important;
+      }
+
+      .socials1 {
+      text-align: center !important;
+      }
+
+      .pt-32 img{
+      padding-top: 32px !important;
+      }
+
+      .pt-24 {
+      padding-top: 24px !important;
+      }
+
+      .w-25 {
+      width:25% !important;
+      max-width:25% !important;
+      }
+
+      .btn-row > table > tbody > tr> td {
+      text-align: left !important;
+      }
+      }
+
+
+      @media (max-width: 660px) {
+      .headline, .btn-row {
+      width: 100% !important;
+      max-width: 100% !important;
+      }
+
+      .fs-32 > div{
+      font-size:32px !important;
+      line-height: 36px !important;
+      }
+      }
+      @media (max-width: 480px) {
+
+      .section > table > tbody > tr > td {
+      padding-left: 24px !important;
+      padding-right: 24px !important;
+      }
+
+      .fs-32 > div{
+      font-size:32px !important;
+      line-height: 36px !important;
+      }
+
+      .fsb-14 a {
+      font-size:14px !important;
+      line-height: 16px !important;
+      }
+
+      .cta a {
+      display: flex !important;
+      align-items: center !important;
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+      gap: 10px !important;
+      }
+
+      .w-100 > table {
+      width:100% !important;
+      }
+
+      .text-center {
+      align: center !important;
+      }
+
+      .px-24 {
+      padding-left: 24px !important;
+      padding-right: 24px !important;
+      }
+
+      .pt-16 {
+      padding-top: 16px !important;
+      }
+
+      .socials1 {
+      text-align: center !important;
+      }
+
+      .pt-16 >td{
+      padding-bottom: 16px !important;
+      }
+
+      .pb-32 {
+      padding-bottom: 32px !important;
+      }
+
+      .pb-32 >td{
+      padding-bottom: 32px !important;
+      }
+
+      .pt-32 img{
+      padding-top: 32px !important;
+      }
+
+      .pt-32 > table > tbody > tr > td {
+      padding-top: 32px !important;
+      }
+
+      .pt-80 > table > tbody > tr > td {
+      padding-top: 80px !important;
+      }
+
+      .wrapper > table > tbody > tr > td {
+      padding-left: 15px !important;
+      padding-right: 15px !important;
+      }
+
+      .w-25 {
+      width:100% !important;
+      max-width:100% !important;
+      }
+
+      .w-50 {
+      width:50% !important;
+      max-width:50% !important;
+      }
+
+      .hide-mobile {
+      display: none !important;
+      }
+
+      .img-center > table {
+      margin: 0 auto !important;
+      }
+
+      .btn {
+      width:100% !important;
+      display: block !important;
+      padding: 0 0 16px 0 !important;
+      }
+      }
+    </mj-style>
+
+  </mj-head>
+  <mj-body width="960px" background-color="#ECF7FF">
+    <mj-wrapper css-class="wrapper wrapper2" background-color="#ECF7FF" padding="0px 15px">
+      <mj-section css-class="pt-32" background-color="#ECF7FF" padding="66px 0px 32px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="fs-" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="12px" line-height="16px" font-style="normal" font-weight="regular" text-decoration="underline" align="center" padding="0px 32px 0px 32px">
+            <a href="#" style="color:#1d4a6b; text-decoration:underline;" class="link">Zur Online-Version</a>
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+
+      <!-- HEADER -->
+      <mj-section background-color="#FFFFFF" padding="0 0" border-radius="8px">
+        <mj-column width="100%">
+          <mj-image href="#" css-class="br-8" src="https://via.placeholder.com/930x364" alt="property 1" padding="0px 0px 0px 0px" />
+
+          <mj-text css-class="pt-24 px-24" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="16px" line-height="22px" font-style="normal" font-weight="bold" text-decoration="none" align="left" padding="33px 32px 0px 32px">
+            Kieferorthopädische Fachpraxis<br />
+            Dr. Visse & Theising
+          </mj-text>
+
+          <mj-text css-class="px-24" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="16px" line-height="16px" font-style="normal" font-weight="regular" text-decoration="none" align="left" padding="54px 32px 0px 32px">
+            Your appointment
+          </mj-text>
+
+          <mj-text css-class="fs-32 px-24" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="48px" line-height="50px" font-style="normal" font-weight="regular" text-decoration="none" align="left" padding="16px 32px 0px 32px">
+            <b> Freitag, 12.04.2024</b><br />
+            <span class="no-link" style="color:#1d4a6b; text-decoration:none;">10:00 Uhr</span>
+          </mj-text>
+
+
+          <mj-button href="#" css-class="w-100 text-center px-24" width="160px" padding="26px 32px" font-size="16px" font-weight="regular" font-family="'Inter', Arial, sans-serif" background-color="#1D4A6B" color="#FFFFFF" border-radius="8px" align="left" inner-padding="12px 6px" line-height="25px">
+            <img src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/47990801-08c7-6691-6ddf-e42e7febb277.png" width="25" valign="bottom" align="left" height="25" alt="arrow" style="padding: 0 0 0 6px; display: block;border:0" /><span>Reschedule</span>
+          </mj-button>
+        </mj-column>
+      </mj-section>
+      <!--/ HEADER -->
+
+      <!-- Ghost Section-->
+      <mj-section background-color="#ECF7FF" padding="16px 0px">
+        <mj-column width="100%"></mj-column>
+      </mj-section>
+      <!--/ Ghost Section-->
+
+      <!-- Copy section -->
+      <mj-section css-class="section" background-color="#FFFFFF" padding="24px 228px 32px 32px" border-radius="8px">
+        <mj-column width="100%">
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="20px" line-height="30px" font-style="normal" font-weight="bold" text-decoration="none" align="left" padding="0px 0px 0px 0px">
+            Interdum et malesuada fames ac ante ipsum primis in faucibus.
+            Phasellus tincidunt convallis odio, ut elementum lorem porttitor vitae.
+          </mj-text>
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="17px" line-height="24px" font-style="normal" font-weight="regular" text-decoration="none" align="left" padding="12px 0px 0px 0px">
+            Donec nec dui scelerisque, efficitur ante ac, sodales sapien. Donec gravida, est euefficitur euismod, leo urna mattis purus, in vulputate lorem est vitae libero. Etiam vestibulum, eros ac aliquam suscipit.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+      <!--/ Copy section -->
+
+
+      <!-- Ghost Section-->
+      <mj-section background-color="#ECF7FF" padding="16px 0">
+        <mj-column width="100%"></mj-column>
+      </mj-section>
+      <!--/ Ghost Section-->
+
+
+      <!-- Add to calendar Section -->
+      <mj-section css-class="btn-row" background-color="#1D4A6B" padding="28px 20px" border-radius="8px">
+        <mj-column width="35%" css-class="dblock headline" vertical-align="middle">
+          <mj-text css-class="fs-1 pb-32" color="#FFFFFF" font-family="'Inter', Arial, sans-serif;" font-size="20px" line-height="22px" font-style="normal" font-weight="bold" text-decoration="none" align="left" padding="0px 0px 0px 0px">
+            Add to calendar
+          </mj-text>
+        </mj-column>
+
+        <mj-column width="65%" vertical-align="middle" css-class="btn-row">
+          <mj-table padding="0 0 00">
+            <tr>
+              <td class="btn" align="left" vertical-align="middle" class="pt-16" style="font-size:0px;padding:0px 16px 0px 0px;word-break:break-word;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;width:100%;line-height:100%;">
+                  <tbody>
+                    <tr>
+                      <td align="center" bgcolor="#1D4A6B" role="presentation" style="border:1px solid #FFFFFF;border-radius:8px;cursor:auto;mso-padding-alt:14px 6px;text-align:center;background:#1D4A6B;" valign="middle">
+                        <a href="#" style="display:inline-block;background:#1D4A6B;color:#FFFFFF;font-family:'Inter', Arial, sans-serif;font-size:16px;font-weight:regular;line-height:18px;margin:0;text-decoration:none;text-transform:none;padding:14px 6px;mso-padding-alt:0px;border-radius:8px;" target="_blank"> Outlook </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+              <td class="btn" align="left" vertical-align="middle" class="pt-16" style="font-size:0px;padding:0px 16px 0px 0px;word-break:break-word;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;width:100%;line-height:100%;">
+                  <tbody>
+                    <tr>
+                      <td align="center" bgcolor="#1D4A6B" role="presentation" style="border:1px solid #FFFFFF;border-radius:8px;cursor:auto;mso-padding-alt:14px 6px;text-align:center;background:#1D4A6B;" valign="middle">
+                        <a href="#" style="display:inline-block;background:#1D4A6B;color:#FFFFFF;font-family:'Inter', Arial, sans-serif;font-size:16px;font-weight:regular;line-height:18px;margin:0;text-decoration:none;text-transform:none;padding:14px 6px;mso-padding-alt:0px;border-radius:8px;" target="_blank"> Apple Calender </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+              <td class="btn" align="left" vertical-align="middle" class="pt-16" style="font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;width:100%;line-height:100%;">
+                  <tbody>
+                    <tr>
+                      <td align="center" bgcolor="#1D4A6B" role="presentation" style="border:1px solid #FFFFFF;border-radius:8px;cursor:auto;mso-padding-alt:14px 6px;text-align:center;background:#1D4A6B;" valign="middle">
+                        <a href="#" style="display:inline-block;background:#1D4A6B;color:#FFFFFF;font-family:'Inter', Arial, sans-serif;font-size:16px;font-weight:regular;line-height:18px;margin:0;text-decoration:none;text-transform:none;padding:14px 6px;mso-padding-alt:0px;border-radius:8px;" target="_blank"> Google Calendar </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+
+          </mj-table>
+        </mj-column>
+      </mj-section>
+      <!--/ Add to calendar Section -->
+
+
+      <!-- Ghost Section-->
+      <mj-section background-color="#ECF7FF" padding="16px 0">
+        <mj-column width="100%"></mj-column>
+      </mj-section>
+      <!--/ Ghost Section-->
+
+
+      <!-- Best Regards Section -->
+      <mj-section css-class="section" background-color="#FFFFFF" padding="24px 32px 32px 32px" border-radius="8px">
+        <mj-column width="52%" vertical-align="bottom">
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="20px" line-height="30px" font-style="normal" font-weight="bold" text-decoration="none" align="left" padding="0px 0px 0px 0px">
+            Best regards </mj-text>
+
+          <mj-image css-class="logo" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/da5cce18-1c9c-7614-6b0e-818423982177.png" alt="property 1" width="160px" align="left" padding="22px 0px 0px 0px" />
+
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="12px" line-height="30px" font-style="normal" font-weight="regular" text-decoration="none" align="left" padding="0px 0px 0px 0px">
+            Dr. Michael Visse</mj-text>
+        </mj-column>
+
+        <mj-column width="48%" vertical-align="bottom">
+          <mj-image css-class="logo" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/54d3269a-8339-104f-c70f-04d80d8457f8.png" alt="property 1" width="126px" align="left" padding="22px 0px 0px 0px" />
+
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="12px" line-height="14px" font-style="normal" font-weight="regular" text-decoration="none" align="left" padding="0px 0px 10px 0px">
+            Claus Theising</mj-text>
+        </mj-column>
+      </mj-section>
+      <!--/ Best Regards Section -->
+
+
+      <!-- Ghost Section-->
+      <mj-section background-color="#ECF7FF" padding="16px 0">
+        <mj-column width="100%"></mj-column>
+      </mj-section>
+      <!--/ Ghost Section-->
+
+
+      <!-- Social Media Section -->
+      <mj-section css-class="section" background-color="#FFFFFF" padding="32px 32px 22px 32px" border-radius="8px">
+        <mj-column width="35%" vertical-align="middle" css-class="dblock">
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="20px" line-height="30px" font-style="normal" font-weight="bold" text-decoration="none" align="left" padding="0px 0px 0px 0px">
+            Follow us</mj-text>
+        </mj-column>
+
+        <mj-column width="65%" css-class="wc-100 dinline" vertical-align="middle">
+          <mj-social align="right" css-class="socials1" padding="0px 0px 0px 0px" font-size="15px" icon-size="32px" mode="horizontal" font-family="'Inter', Arial, sans-serif;">
+
+            <mj-social-element css-class="pt-32" href="#" border-radius="0" padding="0px 30px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/6e69e1ae-9ae8-6dcf-6877-eb33e748e392.png" alt="Website Icon">
+            </mj-social-element>
+
+            <mj-social-element href="https://www.facebook.com/DrVisse.Theising/" border-radius="0" padding="0px 30px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/75d946dc-5367-34f9-5c3b-db40513aaa7f.png" alt="Facebook Icon">
+            </mj-social-element>
+
+            <mj-social-element href="https://www.instagram.com/dr.visse/" border-radius="0" padding="0px 30px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/c30c5679-9a7a-16ac-1cae-b17d06860a5f.png" alt="Youtube Icon">
+            </mj-social-element>
+
+            <mj-social-element href="https://www.youtube.com/user/DrVisseTheising" border-radius="0" padding="0px 30px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/8f6295ea-66c7-8660-f9d4-853dd8476c5b.png" alt="Instagram Icon">
+            </mj-social-element>
+
+            <mj-social-element href="https://www.tiktok.com/@dr.visse_theising" border-radius="0" padding="0px 30px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/17c076a9-5199-e0e6-5578-56397fa97fa2.png" alt="Website Icon">
+            </mj-social-element>
+
+            <mj-social-element href="#" border-radius="0" padding="0px 30px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/d81b743b-e028-e086-0fb6-cca9d908b993.png" alt="IFacebook Icon">
+            </mj-social-element>
+
+            <mj-social-element css-class="pt-32" href="https://wa.me/491774681476" border-radius="0" padding="0px 0px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/c399cc27-35a0-64df-5792-c1c553abbd66.png" alt="Youtube Icon">
+            </mj-social-element>
+          </mj-social>
+        </mj-column>
+      </mj-section>
+      <!--/ Social Media Section -->
+
+
+      <!-- Ghost Section-->
+      <mj-section background-color="#ECF7FF" padding="16px 0">
+        <mj-column width="100%"></mj-column>
+      </mj-section>
+      <!--/ Ghost Section-->
+
+      <!-- Excellent performance Section-->
+      <mj-section css-class="section" background-color="#FFFFFF" padding="25px 32px 32px 32px" border-radius="8px">
+        <mj-column width="54%" vertical-align="top" css-class="headline dblock">
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="20px" line-height="30px" font-style="normal" font-weight="bold" text-decoration="none" align="left" padding="0px 0px 0px 0px">
+            Excellent performance</mj-text>
+        </mj-column>
+
+        <mj-column width="12%" vertical-align="top" css-class="w-50">
+          <mj-image css-class="pt-32 img-center" src="https://via.placeholder.com/76x160" alt="property 1" width="76px" align="right" padding="0px 0px 0px 0px" />
+        </mj-column>
+
+        <mj-column width="1.5%" css-class="hide-mobile"></mj-column>
+
+        <mj-column width="12%" vertical-align="top" css-class="w-50">
+          <mj-image css-class="pt-32 img-center" src="https://via.placeholder.com/89x158" alt="property 1" width="89px" align="center" padding="0px 0px 0px 0px" />
+        </mj-column>
+
+        <mj-column width="1.5%"></mj-column>
+
+        <mj-column width="19%" vertical-align="top">
+          <mj-image css-class="pt-32 img-center" src="https://via.placeholder.com/160x158" alt="property 1" width="160px" align="center" padding="0px 0px 0px 0px" />
+        </mj-column>
+      </mj-section>
+      <!--/ Excellent performance Section-->
+
+
+      <!-- Ghost Section-->
+      <mj-section background-color="#ECF7FF" padding="16px 0">
+        <mj-column width="100%"></mj-column>
+      </mj-section>
+      <!--/ Ghost Section-->
+
+
+      <!-- Contact Us-->
+      <mj-section css-class="section" background-color="#FFFFFF" padding="25px 32px 32px 32px" border-radius="8px">
+        <mj-column width="52%" vertical-align="bottom">
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="20px" line-height="30px" font-style="normal" font-weight="bold" text-decoration="none" align="left" padding="0px 0px 0px 0px">
+            Contact us</mj-text>
+
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="12px" line-height="14px" font-style="normal" font-weight="regular" text-decoration="none" align="left" padding="30px 0px 0px 0px">
+            Postal Address</mj-text>
+
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="17px" line-height="25px" font-style="normal" font-weight="regular" text-decoration="none" align="left" padding="12px 0px 0px 0px">
+            <a href="https://www.dr-visse.de/#gMap1" class="no-link" style="color:#1d4a6b; text-decoration:none;"> Kieferorthopädische Fachpraxis<br />
+              Dr. Visse & Theising<br />
+              Georgstr. 24<br />
+              49809 Lingen</a>
+          </mj-text>
+
+          <mj-button href="https://www.dr-visse.de/#gMap1" css-class="w-100 text-center pb-32" text-align="center" align="left" font-family="'Inter', Arial, sans-serif" line-height="18px" inner-padding="12px 2px" background-color="#FFFFFF" font-size="16px" font-weight="regular" color="#1d4a6b" border-radius="8px" width="125px" padding="18px 0px 0px 0px" border="1px solid #1D4A6B">
+            Show on map
+          </mj-button>
+        </mj-column>
+
+        <mj-column width="48%" vertical-align="bottom">
+          <mj-table padding="0px 0px 24px 0px" line-height="32px">
+            <tr>
+              <td style="padding: 0 10px 0 0;width:8%;vertical-align:middle;line-height:2;" valign="middle">
+                <a href="mailto:info@dr-visse.de" target="_blank">
+                  <img alt="Email Icon" height="22" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/9057a48d-4c17-a2ef-34db-9c2f383c9ef7.png" style="border-radius:0;display:block;" width="22" />
+                </a>
+              </td>
+              <td style="padding: 0 0;width:92%;">
+                <div style="font-family:'Inter', Arial, sans-serif;;font-size:12px;font-style:normal;font-weight:regular;line-height:14px;text-align:left;text-decoration:none;color:#1D4A6B;padding:0 0 10px 0">E-Mail Address</div>
+                <div style="font-family:'Inter', Arial, sans-serif;;font-size:16px;font-style:normal;font-weight:regular;line-height:16px;text-align:left;text-decoration:none;color:#1D4A6B;"><a href="mailto:info@dr-visse.de" class="no-link" style="color:#1d4a6b; text-decoration:none;">info@dr-visse.de</a></div>
+              </td>
+            </tr>
+          </mj-table>
+
+          <mj-table padding="0px 0px 24px 0px">
+            <tr>
+              <td style="padding: 0 10px 0 0;width:8%;vertical-align:middle;line-height:2;" valign="middle">
+                <a href="tel:+4959159077" target="_blank">
+                  <img alt="Phone Icon" height="22" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/318df651-e40b-779f-9769-483e40aa1535.png" style="border-radius:0;display:block;" width="22" />
+                </a>
+              </td>
+              <td style="padding: 0 0;width:92%;">
+                <div style="font-family:'Inter', Arial, sans-serif;;font-size:12px;font-style:normal;font-weight:regular;line-height:14px;text-align:left;text-decoration:none;color:#1D4A6B;padding:0 0 10px 0">Phone Number</div>
+                <div style="font-family:'Inter', Arial, sans-serif;;font-size:16px;font-style:normal;font-weight:regular;line-height:16px;text-align:left;text-decoration:none;color:#1D4A6B;"><a href="tel:+4959159077" class="no-link" style="color:#1d4a6b; text-decoration:none;">0591 / 590 77</a></div>
+              </td>
+            </tr>
+          </mj-table>
+
+          <mj-table padding="0px 0px 14px 0px">
+            <tr>
+              <td style="padding: 0 10px 0 0;width:8%;vertical-align:middle;line-height:2;" valign="middle">
+                <a href="https://www.dr-visse.de/" target="_blank">
+                  <img alt="Website Icon" height="22" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/c6a0fce0-3a7b-8b22-7383-0e5b370e20be.png" style="border-radius:0;display:block;" width="22" />
+                </a>
+              </td>
+              <td style="padding: 0 0;width:92%;">
+                <div style="font-family:'Inter', Arial, sans-serif;;font-size:12px;font-style:normal;font-weight:regular;line-height:14px;text-align:left;text-decoration:none;color:#1D4A6B;padding:0 0 10px 0">Website</div>
+                <div style="font-family:'Inter', Arial, sans-serif;;font-size:16px;font-style:normal;font-weight:regular;line-height:16px;text-align:left;text-decoration:none;color:#1D4A6B;">
+                  <a href="https://www.dr-visse.de/" class="no-link" style="color:#1d4a6b; text-decoration:none;">dr-visse.de</a></div>
+              </td>
+            </tr>
+          </mj-table>
+        </mj-column>
+      </mj-section>
+      <!--/ Contact Us-->
+
+
+      <!-- Footer-->
+      <mj-section background-color="#ECF7FF" css-class="pt-80" padding="104px 0px 60px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="fs-1" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="12px" line-height="14px" font-style="normal" font-weight="regular" text-decoration="none" align="center" padding="0px 0px 0px 0px">
+            Powered by</mj-text>
+
+          <mj-image href="#" css-class="logo img-center" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/d21ac541-112b-e599-9a33-dd07d830a1eb.png" alt="logo" width="134px" align="center" padding="10px 0px 0px 0px" />
+
+
+          <mj-text css-class="pt-16" color="#1D4A6B" font-family="'Inter', Arial, sans-serif;" font-size="12px" line-height="10px" font-style="normal" font-weight="regular" text-decoration="underline" align="center" padding="36px 0px 0px 0px">
+            <a href="#" class="link" style="color:#1d4a6b; text-decoration:underline;"> Unsubscribe</a>
+          </mj-text>
+        </mj-column>
+      </mj-section>
+      <!--/ Footer-->
+
+    </mj-wrapper>
+
+  </mj-body>
+</mjml>
